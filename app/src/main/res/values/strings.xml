@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">AgroSmart</string>
+    <string name="app_full_name">AgroSmart Curumaní</string>
+    <string name="rn01_disclaimer">Este resultado es una orientación preliminar por imagen y no reemplaza la visita de un ingeniero agrónomo certificado.</string>
+    <string name="rn10_zootecnista">Orientación general de ración. Consulta a un médico veterinario o zootecnista antes de cambiar la dieta.</string>
+    <string name="offline_banner">Sin conexión · Guardado en el teléfono</string>
+    <string name="demo_badge">[EJEMPLO – por validar]</string>
+</resources>

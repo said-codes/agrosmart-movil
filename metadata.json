@@ -1,0 +1,6 @@
+{
+  "name": "AgroSmart",
+  "description": "Diagnóstico offline de Moniliasis en cacao y Sigatoka negra en plátano, riesgo climático por vereda, dosis, bitácora e inventario para Curumaní.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
